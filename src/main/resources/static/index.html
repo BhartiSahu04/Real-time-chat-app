@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSync | Community Chat Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+
+<div id="username-page">
+    <div class="username-page-container">
+        <div class="glass-card">
+            <div class="welcome-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+            <h1 class="title">Welcome to DevSync</h1>
+            <p class="subtitle">Join the conversation with the community</p>
+            <form id="usernameForm" name="usernameForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Enter your username..." autocomplete="off" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="username-submit">Join Chatroom</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div id="chat-page" class="hidden">
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="header-info">
+                <div class="status-dot"></div>
+                <h2>DevSync Community</h2>
+            </div>
+            <div class="header-actions">
+                <i class="fa-solid fa-circle-info"></i>
+            </div>
+        </div>
+
+        <div class="connecting">
+            <span>Establishing secure connection...</span>
+        </div>
+
+        <ul id="messageArea">
+        </ul>
+
+        <form id="messageForm" name="messageForm">
+            <div class="input-wrapper">
+                <input type="text" id="message" placeholder="Write a message..." autocomplete="off"/>
+                <button type="submit" class="send-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.1.4/sockjs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>
